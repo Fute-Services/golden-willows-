@@ -9,10 +9,11 @@ export default function EntrancePageGoldenWillows() {
 
         <div className="w-screen h-screen">
             <WithoutbgHeader />
-            {/* Self-hosted tour: the player lives in public/pano/pano1, its
-                tiles and skin artwork stream from Cloudflare Images. */}
+            {/* Externally hosted tour. The self-hosted copy still lives in
+                public/pano/pano1 (its tiles stream from Cloudflare Images) if
+                this ever needs to point back at /pano/pano1/index.html. */}
             <iframe
-                src="/pano/pano1/index.html"
+                src="https://futeservices.com/25-26/Hiranandani%20Golden%20Willows%20Panvel%20360/index.html"
                 className="w-full h-full border-0"
                 title="Pano2VR Tour"
             ></iframe>
