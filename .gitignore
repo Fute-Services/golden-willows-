@@ -1,0 +1,46 @@
+# --- secrets: never commit, this repo is public -----------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- dependencies / build output --------------------------------------------
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# --- the images themselves ---------------------------------------------------
+# Every image now lives on Cloudflare Images. backup/ holds the local master
+# copy (1.3 GB) and is deliberately NOT tracked here — that bulk is exactly what
+# this migration removed from the codebase. What IS tracked is everything needed
+# to rebuild or re-upload it: manifest.json, cloudflare-urls.json and the
+# scripts. See backup/README.md.
+backup/assets/
+backup/pano/
+backup/site/
+backup/_originals/
+backup/.upload-progress.json
+
+# --- local archives ----------------------------------------------------------
+_archive/
+
+# --- logs / editor -----------------------------------------------------------
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

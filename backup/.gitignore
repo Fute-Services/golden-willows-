@@ -1,0 +1,5 @@
+# never commit credentials
+.env
+
+# upload checkpoint — local resume state, not source of truth
+.upload-progress.json
