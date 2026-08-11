@@ -3,6 +3,8 @@
 Hiranandani Golden Willows — React + TypeScript + Vite site with an embedded
 Pano2VR 360° tour.
 
+**Live:** https://golden-willows-two.vercel.app
+
 ## Layout
 
 ```
@@ -47,6 +49,13 @@ This layout took the production build from **1.1 GB to 4.6 MB**.
 
 ## Deployment
 
-Vercel, with **Root Directory set to `main`**. Config lives in
-`main/vercel.json` — SPA rewrites so client-side routes survive a refresh, plus
-long cache headers on hashed build assets.
+Vercel project `futeservices/golden-willows`, connected to this repo and
+deploying `main` on every push.
+
+**Root Directory is set to `main`** in the project settings — the repo root
+holds both `main/` and `backup/`, so without it Vercel would look for
+`package.json` at the top level and the build would fail.
+
+The rest of the config lives in `main/vercel.json`: SPA rewrites so client-side
+routes survive a refresh (the `_redirects` file in `public/` is Netlify-only and
+Vercel ignores it), plus long cache headers on the hashed build assets.
