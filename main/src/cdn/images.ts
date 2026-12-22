@@ -2,6 +2,9 @@
 // Every image lives on Cloudflare Images; the originals are in backup/.
 // To repoint the whole site (new account, new variant), change CDN_BASE / VARIANT.
 
+import { MEDIA_BASE } from "../offlineConfig";
+import { LOCAL_IMAGES } from "./localImages";
+
 export const CDN_BASE = "https://imagedelivery.net/P8tnuaA1tzTsMrrU-cVoNg";
 
 // 'web' caps the long edge at 1920px (scale-down, so nothing is upscaled and
@@ -12,7 +15,15 @@ export const CDN_BASE = "https://imagedelivery.net/P8tnuaA1tzTsMrrU-cVoNg";
 export const VARIANT = "web";
 
 /** Build a delivery URL from a Cloudflare Images custom path ID. */
-export const cdn = (id: string) => `${CDN_BASE}/${id}/${VARIANT}`;
+export const cdn = (id: string) =>
+  MEDIA_BASE && LOCAL_IMAGES[id] ? localImage(id) : `${CDN_BASE}/${id}/${VARIANT}`;
+
+/** Offline build: URL of the downloaded copy of a Cloudflare image. */
+export const localImage = (id: string) =>
+  `${MEDIA_BASE}/images/golden-willows/${LOCAL_IMAGES[id].split('/').map(encodeURIComponent).join('/')}`;
+
+/** Same image as a fixed Cloudflare URL online, the local copy in the offline build. */
+export const cdnFixed = (id: string, onlineUrl: string) => (MEDIA_BASE && LOCAL_IMAGES[id] ? localImage(id) : onlineUrl);
 
 
 // assets/acacia-tower

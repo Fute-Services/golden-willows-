@@ -4,6 +4,7 @@ import WithoutbgHeader from '../components/WithoutbgHeader';
 import Tooltip from '@mui/material/Tooltip';
 import { data } from '../data/GoldenMasterPlanData';
 import { useNavigate } from 'react-router-dom';
+import { MEDIA_BASE, isOfflineBuild } from '../offlineConfig';
 export default function GoldenWillowsLayout() {
     const [hoveredId, setHoveredId] = useState<Number | null>(null);
     const [selectedId, setSelectedId] = useState<Number | null>(null);
@@ -216,12 +217,21 @@ export default function GoldenWillowsLayout() {
                     >
                         ✕
                     </button>
+                    {isOfflineBuild ? (
+                    <video
+                        src={`${MEDIA_BASE}/videos/Golden_Willows/Golden_Willows_Walkthrough.mp4`}
+
+                        className="w-[85%] h-full"
+                        autoPlay playsInline controls
+                    />
+                    ) : (
                     <iframe
                         src="https://fast.wistia.net/embed/iframe/tc3gj6wsb0?videoFoam=true&autoplay=1"
 
                         className="w-[85%] h-full"
                         allow="autoplay; fullscreen"
                     />
+                    )}
 
                 </div>
             )}

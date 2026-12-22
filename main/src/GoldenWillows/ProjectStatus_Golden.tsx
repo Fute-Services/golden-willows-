@@ -1,5 +1,6 @@
 import Header from "../components/Header";
 import { goldenwillowsProjecthighlights as bgImage } from '../cdn/images';
+import { MEDIA_BASE, isOfflineBuild } from '../offlineConfig';
 export default function VideoPreview() {
    
     return (
@@ -21,6 +22,18 @@ export default function VideoPreview() {
             overflow: "hidden",
           }}
         >
+          {isOfflineBuild ? (
+          <video
+              src={`${MEDIA_BASE}/videos/Golden_Willows/Golden_Willows_Project_Status_Timelapse.mp4`}
+            title="Wistia Video"
+            style={{
+              width: "100%",
+              height: "100%",
+              border: "0",
+            }}
+              autoPlay muted playsInline controls
+          />
+          ) : (
           <iframe
             src="https://fast.wistia.net/embed/iframe/uhlrcyrlsv?seo=false&videoFoam=true&autoplay=1&muted=1&playbar=false"
             title="Wistia Video"
@@ -32,6 +45,7 @@ export default function VideoPreview() {
               border: "0",
             }}
           />
+          )}
         </div>
       </div>
       {/* <Navbar /> */}

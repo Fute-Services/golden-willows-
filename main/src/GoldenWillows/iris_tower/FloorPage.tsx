@@ -5,6 +5,7 @@ import CloseIcon from "@mui/icons-material/Close";
 import { data } from '../../data/GoldenWillowsData';
 import { irisIrisFloorR as irisRefugeFloorPlan, irisJodiIrisJodiTowerPlanTypical as irisJodiTypicalPlan, irisJodiIrisJodiTowerPlanRefuge as irisJodiRefugePlan } from '../../cdn/images';
 import WithoutbgHeader from '../../components/WithoutbgHeader';
+import { MEDIA_BASE, isOfflineBuild } from '../../offlineConfig';
 
 // Refuge floors for Iris tower
 const REFUGE_FLOORS = [6, 11, 16, 21, 26, 31, 36];
@@ -344,6 +345,15 @@ export default function FloorPage() {
                         Go Back
                     </Button>
 
+                    {isOfflineBuild ? (
+                    <video
+                        src={`${MEDIA_BASE}/videos/Golden_Willows/Golden_Willows_Floor_Unit_Walkthrough.mp4`}
+                        title="Walk Through Video"
+                        className="w-[90vw] h-[80vh] rounded-lg shadow-lg"
+                        style={{ border: "none" }}
+                        playsInline controls
+                    />
+                    ) : (
                     <iframe
                         src="https://fast.wistia.net/embed/iframe/bbkkdvtoa8"
                         title="Walk Through Video"
@@ -352,6 +362,7 @@ export default function FloorPage() {
                         className="w-[90vw] h-[80vh] rounded-lg shadow-lg"
                         style={{ border: "none" }}
                     />
+                    )}
                 </Box>
             </Modal>
         </div>

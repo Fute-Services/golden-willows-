@@ -1,4 +1,5 @@
 import { useNavigate } from "react-router-dom";
+import { MEDIA_BASE, isOfflineBuild } from '../../../offlineConfig';
 
 const Walkthrough = () => {
   const navigate = useNavigate();
@@ -15,6 +16,14 @@ const Walkthrough = () => {
       </button>
 
       {/* Wistia Video */}
+      {isOfflineBuild ? (
+      <video
+          src={`${MEDIA_BASE}/videos/Golden_Willows/Golden_Willows_Floor_Unit_Walkthrough.mp4`}
+        title="Walkthrough Video"
+        className="w-full h-full"
+          playsInline controls
+      />
+      ) : (
       <iframe
         src="https://fast.wistia.net/embed/iframe/bbkkdvtoa8"
         title="Walkthrough Video"
@@ -23,6 +32,7 @@ const Walkthrough = () => {
         allowFullScreen
         frameBorder="0"
       />
+      )}
     </div>
   );
 };

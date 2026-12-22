@@ -1,5 +1,6 @@
 import { projecthighexterior as bgImage } from '../cdn/images';
 import Header from '../components/Header';
+import { MEDIA_BASE, isOfflineBuild } from '../offlineConfig';
 
 
 
@@ -23,6 +24,18 @@ export default function LocationPage_Gold() {
             overflow: "hidden",
           }}
         >
+          {isOfflineBuild ? (
+          <video
+              src={`${MEDIA_BASE}/videos/Golden_Willows/Golden_Willows_Location_Map.mp4`}
+            title="Wistia Video"
+            style={{
+              width: "100%",
+              height: "100%",
+              border: "0",
+            }}
+              autoPlay muted playsInline controls
+          />
+          ) : (
           <iframe
             src="https://fast.wistia.net/embed/iframe/nxzj4cbvyh?videoFoam=true&autoplay=1&muted=1&playbar=false"
             title="Wistia Video"
@@ -34,6 +47,7 @@ export default function LocationPage_Gold() {
               border: "0",
             }}
           />
+          )}
         </div>
       </div>
       {/* <Navbar /> */}
