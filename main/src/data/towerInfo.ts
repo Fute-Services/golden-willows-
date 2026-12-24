@@ -15,7 +15,7 @@ export const TOWER_INFO: Record<string, TowerInfo> = {
   iris:      { config: "3 BHK",         refugeConfig: "3 BHK & 4 BHK",        apartments: 4, refugeApartments: 3, views: "Forest, River and Hill" },
   acacia:    { config: "1 BHK & 2 BHK", refugeConfig: "1 BHK & 2 BHK",        apartments: 8, refugeApartments: 7, views: "Forest, River and Hill" },
   mayflower: { config: "3 BHK & 4 BHK", refugeConfig: "2 BHK, 3 BHK & 4 BHK", apartments: 4, refugeApartments: 4, views: "Garden and Hill" },
-  marigold:  { config: "2 BHK & 3 BHK", refugeConfig: "2 BHK, 3 BHK & 4 BHK", apartments: 6, refugeApartments: 5, views: "Garden and Hill View" },
+  marigold:  { config: "2 BHK & 3 BHK", refugeConfig: "2 BHK & 3 BHK & 4 BHK", apartments: 6, refugeApartments: 5, views: "Garden and Hill View" },
   zenia:     { config: "3 BHK",         refugeConfig: "2 BHK & 3 BHK",        apartments: 4, refugeApartments: 4, views: "Garden and Hill View" },
   aster:     { config: "3 BHK",         refugeConfig: "3 BHK",                apartments: 4, refugeApartments: 4, views: "Garden and Hill View" },
 };
