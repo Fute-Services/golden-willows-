@@ -3,6 +3,7 @@ import { useNavigate, useParams, useLocation } from "react-router-dom";
 import { Tooltip, Button, Modal, Box, IconButton } from "@mui/material";
 import CloseIcon from "@mui/icons-material/Close";
 import { data } from '../../data/GoldenWillowsData';
+import { towerInfo } from '../../data/towerInfo';
 import { irisIrisFloorR as irisRefugeFloorPlan, irisJodiIrisJodiTowerPlanTypical as irisJodiTypicalPlan, irisJodiIrisJodiTowerPlanRefuge as irisJodiRefugePlan } from '../../cdn/images';
 import WithoutbgHeader from '../../components/WithoutbgHeader';
 import { MEDIA_BASE, isOfflineBuild } from '../../offlineConfig';
@@ -41,6 +42,7 @@ export default function FloorPage() {
 
     const floorNumber = id ? parseInt(id) : 3;
     const isRefugeFloor = REFUGE_FLOORS.includes(floorNumber);
+    const panel = towerInfo("iris", floorNumber);
 
     // ─── Standard floor units (template from floors[0]) ───
     const rawFloor = tower?.floors?.[0];
@@ -298,14 +300,14 @@ export default function FloorPage() {
                     {/* Tower info */}
                     <Box sx={{ mt: 2, pt: 2, borderTop: "1px solid #dcdcdc", display: "flex", flexDirection: "column", gap: 1.5, textAlign: "left", width: "100%" }}>
                         <div className="text-[13px] text-gray-700 font-semibold">
-                            Tower: <span className="font-normal text-gray-600">{tower.name.charAt(0) + tower.name.slice(1).toLowerCase()}</span>
+                            Tower Name: <span className="font-normal text-gray-600">{tower.name.charAt(0) + tower.name.slice(1).toLowerCase()}</span>
                         </div>
                         <div className="text-[13px] text-gray-700 font-semibold">
-                            Config: <span className="font-normal text-gray-600">{tower.description[0]?.configuration || "3 BHK & 4 BHK"}</span>
+                            Configuration Available: <span className="font-normal text-gray-600">{panel?.config || tower.description[0]?.configuration || "3 BHK & 4 BHK"}</span>
                         </div>
-                        <div className="text-[13px] text-gray-700 font-semibold">4 Apartments Per Floor</div>
+                        <div className="text-[13px] text-gray-700 font-semibold">{panel?.apartments ?? 4} Apartments Per Floor</div>
                         <div className="text-[13px] text-gray-700 font-semibold">
-                            Views: <span className="font-normal text-gray-600">Garden and City</span>
+                            Unique Views Of the <span className="font-normal text-gray-600">{panel?.views || "Garden and City"}</span>
                         </div>
                     </Box>
                 </div>

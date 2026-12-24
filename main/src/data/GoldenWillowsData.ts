@@ -616,7 +616,7 @@ export const data = [
                 buttonSettings: {
                     threeBHK: {
                         bgColor: "#eca9f7",
-                        text: "2BHK PRESIDENTIA",
+                        text: "2BHK GRANDE",
                     },
                     fourBHK: {
                         bgColor: "#fde617ff",
@@ -785,7 +785,7 @@ export const data = [
                             {
                                 id: 4,
                                 name: "Balcony",
-                                size: "7'0\" x 4'\"",
+                                size: "7'0\" x 4'6\"",
                                 polygon: "633,272,593,418,938,423,961,275",
                             },
                             {
@@ -833,7 +833,7 @@ export const data = [
                             {
                                 id: 12,
                                 name: "Master Balcony",
-                                size: "6.0\" x 4'0\"",
+                                size: "6'0\" x 4'0\"",
                                 polygon: "1992,288,2016,428,2308,423,2279,293",
                             },
                             {
@@ -907,7 +907,7 @@ export const data = [
                             {
                                 id: 12,
                                 name: "Master Balcony",
-                                size: "6.0\" x 4'0\"",
+                                size: "6'0\" x 4'0\"",
                                 polygon: "2059,308,2059,517,2366,523,2371,311",
                             },
                             {
@@ -929,6 +929,12 @@ export const data = [
                         image2D: jasmine2dUnit3,
                         image2Dstatic: jasmineStaticUnit3,
                         rooms: [
+                            {
+                                id: 90,
+                                name: "Master Balcony",
+                                size: "6'0\" x 4'0\"",
+                                polygon: "",
+                            },
                             {
                                 id: 1,
                                 name: "Master Bedroom",
@@ -956,7 +962,7 @@ export const data = [
                             {
                                 id: 6,
                                 name: "Master Bedroom Passage",
-                                size: "4'0\" x 3'3\"",
+                                size: "6'2\" x 3'3\"",
                                 polygon: "1046,771,1051,898,1375,898,1369,771",
                             },
                             {
@@ -1030,7 +1036,7 @@ export const data = [
                             {
                                 id: 6,
                                 name: "Master Bedroom Passage",
-                                size: "4'0\" x 3'3\"",
+                                size: "6'2\" x 3'3\"",
                                 polygon: "1036,993,1343,993,1351,1155,1036,1160",
                             },
                             {
@@ -1139,7 +1145,7 @@ export const data = [
                             {
                                 id: 13,
                                 name: "Kitchen",
-                                size: "7'0\" x 9'0\"",
+                                size: "7'2\" x 9'0\"",
                                 polygon: "1004,471,1365,474,1348,794,951,800,964,682",
                             },
                             {
@@ -1201,7 +1207,7 @@ export const data = [
                             {
                                 id: 13,
                                 name: "Kitchen",
-                                size: "7'0\" x 9'0\"",
+                                size: "7'2\" x 9'0\"",
                                 polygon: "1004,442,1404,444,1412,950,993,961",
                             },
                             {
@@ -1244,13 +1250,13 @@ export const data = [
                             {
                                 id: 5,
                                 name: "Passage",
-                                size: "14'4\" x 3'3\"",
+                                size: "13'10\" x 3'3\"",
                                 polygon: "1057,574,1049,704,1738,709,1735,572 ",
                             },
                             {
                                 id: 6,
                                 name: "Master Bedroom Passage",
-                                size: "4'0\" x 3'3\"",
+                                size: "4'6\" x 3'3\"",
                                 polygon: "1748,577,1754,707,1945,709,1942,579",
                             },
                             {
@@ -1274,7 +1280,7 @@ export const data = [
                             {
                                 id: 13,
                                 name: "Kitchen",
-                                size: "7'0\" x 9'0\"",
+                                size: "7'2\" x 9'0\"",
                                 polygon: "1057,720,1430,723,1425,1131,1017,1131",
                             },
                             {
@@ -1306,13 +1312,13 @@ export const data = [
                             {
                                 id: 5,
                                 name: "Passage",
-                                size: "14'4\" x 3'3\"",
+                                size: "13'10\" x 3'3\"",
                                 polygon: "980,622,980,791,1669,799,1666,632",
                             },
                             {
                                 id: 6,
                                 name: "Master Bedroom Passage",
-                                size: "4'0\" x 3'3\"",
+                                size: "4'6\" x 3'3\"",
                                 polygon: "1672,630,1672,799,1894,802,1900,632",
                             },
                             {
@@ -1336,7 +1342,7 @@ export const data = [
                             {
                                 id: 13,
                                 name: "Kitchen",
-                                size: "7'0\" x 9'0\"",
+                                size: "7'2\" x 9'0\"",
                                 polygon: "993,815,993,1282,1356,1282,1356,810",
                             },
                             {
@@ -1727,7 +1733,7 @@ export const data = [
                             {
                                 id: 13,
                                 name: "Kitchen",
-                                size: "7'0\" x 9'0\"",
+                                size: "7'2\" x 9'0\"",
                                 polygon: "1629,605,2019,605,2072,989,1645,997",
                             },
                             {
@@ -1789,7 +1795,7 @@ export const data = [
                             {
                                 id: 13,
                                 name: "Kitchen",
-                                size: "7'0\" x 9'0\"",
+                                size: "7'2\" x 9'0\"",
                                 polygon: "1621,807,1992,805,1995,1284,1619,1287",
                             },
                             {
@@ -3043,7 +3049,7 @@ export const data = [
                 buttonSettings: {
                     threeBHK: {
                         bgColor: "#eca9f7",
-                        text: "2BHK PRESIDENTIA",
+                        text: "2BHK GRANDE",
                     },
                     fourBHK: {
                         bgColor: "#fde617ff",
@@ -3260,7 +3266,7 @@ export const data = [
                             {
                                 id: 12,
                                 name: "Master Balcony",
-                                size: "6.0\" x 4'0\"",
+                                size: "6'0\" x 4'0\"",
                                 polygon: "1992,288,2016,428,2308,423,2279,293",
                             },
                             {
@@ -3334,7 +3340,7 @@ export const data = [
                             {
                                 id: 12,
                                 name: "Master Balcony",
-                                size: "6.0\" x 4'0\"",
+                                size: "6'0\" x 4'0\"",
                                 polygon: "2087,536,2085,319,2384,324,2387,542",
                             },
                             {
@@ -5236,7 +5242,7 @@ export const data = [
         description: [
             {
                 towerName: "ORCHID",
-                configuration: "2 BHK & 3 BHK",
+                configuration: "2 BHK",
             },
         ],
         floorsData: [
@@ -5502,7 +5508,7 @@ export const data = [
                 buttonSettings: {
                     threeBHK: {
                         bgColor: "rgba(236,169,247,0.3)",
-                        text: "3BHK PRESIDENTIA",
+                        text: "3BHK SIGNATURE",
                     },
                     // fourBHK: {
                     //     bgColor: "#eca9f7",
@@ -5628,7 +5634,7 @@ export const data = [
                             },
                             {
                                 id: 2,
-                                name: "Walk In",
+                                name: "Master Lounge Passage",
                                 size: "5'7'' x 3'6''",
                                 polygon: "1909,535,1922,617,1734,617,1737,535",
                             },
@@ -5737,7 +5743,7 @@ export const data = [
                             {
                                 id: 20,
                                 name: "Toilet",
-                                size: "7'0'' x 4'0''",
+                                size: "5'0'' x 8'0''",
                                 polygon: "1766,999,1949,999,1967,1155,1957,1158,1965,1235,1782,1235",
                             },
                             {
@@ -5854,7 +5860,7 @@ export const data = [
                             },
                             {
                                 id: 2,
-                                name: "Walk In",
+                                name: "Master Lounge Passage",
                                 size: "5'7'' x 3'6''",
                                 polygon: "1745,661,1745,752,1888,754,1885,661",
                             },
@@ -5963,7 +5969,7 @@ export const data = [
                             {
                                 id: 20,
                                 name: "Toilet",
-                                size: "7'0'' x 4'0''",
+                                size: "5'0'' x 8'0''",
                                 polygon: "1743,1155,1742,1370,1870,1370,1870,1296,1880,1296,1878,1155",
                             },
                             {
@@ -6078,7 +6084,7 @@ export const data = [
                             {
                                 id: 15,
                                 name: "Balcony",
-                                size: "7'0'' x 5'0''",
+                                size: "8'0'' x 5'0''",
                                 polygon: "662,991,1043,988,1035,1078,1043,1083,1030,1184,612,1184",
                             },
                         ],
@@ -6170,7 +6176,7 @@ export const data = [
                             {
                                 id: 15,
                                 name: "Balcony",
-                                size: "7'0'' x 5'0''",
+                                size: "8'0'' x 5'0''",
                                 polygon: "719,1234,1046,1237,1046,1444,720,1444",
                             },
                         ],
@@ -6276,7 +6282,7 @@ export const data = [
                             {
                                 id: 15,
                                 name: "Balcony",
-                                size: "7'0'' x 5'0''",
+                                size: "8'0'' x 5'0''",
                                 polygon: "1954,990,2335,990,2357,1077,2365,1088,2383,1181,1973,1183,1959,1088,1965,1077",
                             },
                         ],
@@ -6368,7 +6374,7 @@ export const data = [
                             {
                                 id: 15,
                                 name: "Balcony",
-                                size: "7'0'' x 5'0''",
+                                size: "8'0'' x 5'0''",
                                 polygon: "2259,1219,1919,1218,1922,1431,2261,1431",
                             },
                         ],
@@ -6474,7 +6480,7 @@ export const data = [
                             {
                                 id: 15,
                                 name: "Balcony",
-                                size: "7'0'' x 5'0''",
+                                size: "8'0'' x 5'0''",
                                 polygon: "2198,388,1885,388,1906,507,2222,502",
                             },
                         ],
@@ -6566,7 +6572,7 @@ export const data = [
                             {
                                 id: 15,
                                 name: "Balcony",
-                                size: "7'0'' x 5'0''",
+                                size: "8'0'' x 5'0''",
                                 polygon: "1903,310,2243,307,2243,522,1904,525",
                             },
                         ],
@@ -7525,7 +7531,7 @@ export const data = [
         description: [
             {
                 towerName: "Acacia",
-                configuration: "2 BHK ",
+                configuration: "1 BHK & 2 BHK",
             },
         ],
         floorsData: [
@@ -7759,11 +7765,11 @@ export const data = [
                 buttonSettings: {
                     threeBHK: {
                         bgColor: "#eca9f7",
-                        text: "2BHK PRESIDENTIA",
+                        text: "1BHK CLASSIC",
                     },
                     fourBHK: {
                         bgColor: "#fde617ff",
-                        text: "2BHK PREMIA",
+                        text: "2BHK EXECUTIVE",
                     },
                 },
                 units: [
@@ -7779,9 +7785,27 @@ export const data = [
                         image2Dstatic: acaciaStaticUnit1,
                         rooms: [
                             {
+                                id: 90,
+                                name: "Balcony",
+                                size: "7'0\" x 3'9\"",
+                                polygon: "",
+                            },
+                            {
+                                id: 90,
+                                name: "Passage",
+                                size: "5'0\" x 3'3\"",
+                                polygon: "",
+                            },
+                            {
+                                id: 90,
+                                name: "CB",
+                                size: "7'0\" x 2'0\"",
+                                polygon: "",
+                            },
+                            {
                                 id: 1,
                                 name: "Master Bedroom",
-                                size: "10'3\" x 18'0\"",
+                                size: "10'0\" x 11'0\"",
                                 polygon: "818,299,696,754,1131,754,1141,680,1342,680,1335,566,1350,299",
                             },
                             {
@@ -7817,7 +7841,7 @@ export const data = [
                             {
                                 id: 9,
                                 name: "Living/Dining",
-                                size: "10'3\" x 16'6\" 3'5\" x 8'4\"",
+                                size: "10'0\" x 15'6\" + 3'5\" x 8'4\"",
                                 polygon: "1658,897,2537,895,2338,315,2235,315,2200,196,1846,199,1867,321,1811,318,1838,543,1639,551",
                             },
                             {
@@ -8064,7 +8088,7 @@ export const data = [
                     {
                         id: 103,
                         name: "Unit No-3",
-                        type: "2 BHK",
+                        type: "1 BHK",
                         size: "1400 sq.ft",
                         hoverColor: "rgba(236,169,247,0.3)",
                         polygonPoints: "623,131,809,134,825,177,819,176,819,181,735,181,742,200,634,200",
@@ -8223,7 +8247,7 @@ export const data = [
                     {
                         id: 104,
                         name: "Unit No-4",
-                        type: "2 BHK",
+                        type: "1 BHK",
                         size: "1400 sq.ft",
                         hoverColor: "rgba(236,169,247,0.3)",
                         polygonPoints: "632,200,740,199,748,219,836,218,855,272,713,280,664,278,658,269,643,268",
@@ -8367,6 +8391,12 @@ export const data = [
                         image2Dstatic: acaciaStaticUnit5,
                         rooms: [
                             {
+                                id: 90,
+                                name: "CB",
+                                size: "7'0\" x 2'0\"",
+                                polygon: "",
+                            },
+                            {
                                 id: 1,
                                 name: "Master Bedroom",
                                 size: "10'0\" x 11'0\"",
@@ -8405,7 +8435,7 @@ export const data = [
                             {
                                 id: 9,
                                 name: "Living/Dining",
-                                size: "10'0\" x 15'6\"",
+                                size: "10'0\" x 15'6\" + 3'5\" x 8'4\"",
                                 polygon: "569,351,315,1023,1080,1016,1155,689,1361,685,1365,344",
                             },
                             {
@@ -8467,7 +8497,7 @@ export const data = [
                             {
                                 id: 9,
                                 name: "Living/Dining",
-                                size: "10'0\" x 15'6\"",
+                                size: "10'0\" x 15'6\" + 3'5\" x 8'4\"",
                                 polygon: "670,540,1324,523,1324,952,1158,942,1134,1269,667,1266",
                             },
                             {
@@ -8501,6 +8531,12 @@ export const data = [
                         image2D: acacia2dUnit6,
                         image2Dstatic: acaciaStaticUnit6,
                         rooms: [
+                            {
+                                id: 90,
+                                name: "CB",
+                                size: "7'0\" x 2'0\"",
+                                polygon: "",
+                            },
                             {
                                 id: 1,
                                 name: "Master Bedroom",
@@ -8540,7 +8576,7 @@ export const data = [
                             {
                                 id: 9,
                                 name: "Living/Dining",
-                                size: "10'0\" x 15'6\"",
+                                size: "10'0\" x 15'6\" + 3'5\" x 8'4\"",
                                 polygon: "1595,351,2391,354,2631,1013,1896,1013,1832,685,1602,672",
                             },
                             {
@@ -8614,7 +8650,7 @@ export const data = [
                             {
                                 id: 9,
                                 name: "Living/Dining",
-                                size: "10'0\" x 15'6\"",
+                                size: "10'0\" x 15'6\" + 3'5\" x 8'4\"",
                                 polygon: "1830,1290,2304,1280,2312,552,1671,558,1671,947,1827,952",
                             },
                             {
@@ -8641,7 +8677,7 @@ export const data = [
                     {
                         id: 107,
                         name: "Unit No-7",
-                        type: "2 BHK",
+                        type: "1 BHK",
                         size: "1400 sq.ft",
                         hoverColor: "rgba(236,169,247,0.3)",
                         polygonPoints: "253,199,146,199,140,219,49,220,28,272,61,273,124,274,118,289,172,289,177,270,186,271,185,279,226,281,226,272,239,272",
@@ -8652,7 +8688,7 @@ export const data = [
                             {
                                 id: 1,
                                 name: "Master Bedroom",
-                                size: "10'3\" x 13'0\"",
+                                size: "10'0\" x 11'10\"",
                                 polygon: "477,1008,1268,1008,1300,424,630,424",
                             },
                             // {
@@ -8664,13 +8700,13 @@ export const data = [
                             {
                                 id: 4,
                                 name: "Balcony",
-                                size: "7'0\" x 4'6\"",
+                                size: "6'0\" x 3'9\"",
                                 polygon: "2049,891,2518,886,2603,1135,2076,1135,2055,1026,2068,1021",
                             },
                             {
                                 id: 5,
                                 name: "Passage",
-                                size: "12'10\" x 3'3\"",
+                                size: "7'9\" x 3'3\"",
                                 polygon: "1321,413,1319,558,1851,558,1832,413",
                             },
                             // {
@@ -8688,34 +8724,28 @@ export const data = [
                             {
                                 id: 9,
                                 name: "Living/Dining",
-                                size: "10'3\" x 18'0\"",
+                                size: "10'0\" x 15'0\"",
                                 polygon: "1811,212,2431,214,2661,873,1896,879",
                             },
                             {
                                 id: 11,
                                 name: "Toilet",
-                                size: "4'6\" x 7'6\"",
+                                size: "7'6\" x 4'6\"",
                                 polygon: "1274,405,1271,219,1772,214,1790,405",
                             },
                             {
                                 id: 13,
                                 name: "Kitchen",
-                                size: "8'0\" x 10'0\"",
+                                size: "7'1\" x 8'2\"",
                                 polygon: "1298,1007,1862,1007,1814,579,1774,571,1734,590,1655,592,1591,576,1313,576",
                             },
                             {
                                 id: 14,
                                 name: "Utility",
-                                size: "4'9\" x 3'9\"",
+                                size: "5'7\" x 3'4\"",
                                 polygon: "1319,1034,1893,1029,1917,1254,1750,1254,1742,1357,1419,1360,1419,1264,1308,1251",
                             },
-                            {
-                                id: 8,
-                                name: "CB",
-                                size: "8'7\" x 2'0\"",
-                                polygon: "1992,433,2000,501,2411,499,2398,438",
-                            },
-                            // {
+                                                        // {
                             //     id: 12,
                             //     name: "Master Balcony",
                             //     size: "6'0\" x 4'0\"",
@@ -8800,7 +8830,7 @@ export const data = [
                     {
                         id: 108,
                         name: "Unit No-8",
-                        type: "2 BHK",
+                        type: "1 BHK",
                         size: "1400 sq.ft",
                         hoverColor: "rgba(236,169,247,0.3)",
                         polygonPoints: "254,199,145,198,150,179,67,179,64,173,75,146,85,145,89,159,100,159,99,149,104,152,109,132,167,129,167,119,178,118,179,128,202,129,202,119,212,119,211,131,267,132",
@@ -8811,7 +8841,7 @@ export const data = [
                             {
                                 id: 1,
                                 name: "Master Bedroom",
-                                size: "10'0\" x 11'0\"",
+                                size: "10'0\" x 11'10\"",
                                 polygon: "681,328,1313,325,1303,884,556,879",
                             },
                             // {
@@ -8873,7 +8903,7 @@ export const data = [
                             {
                                 id: 1,
                                 name: "Master Bedroom",
-                                size: "10'0\" x 11'0\"",
+                                size: "10'0\" x 11'10\"",
                                 polygon: "760,494,1390,492,1387,1240,763,1235",
                             },
                             // {
@@ -10019,7 +10049,7 @@ export const data = [
         description: [
             {
                 towerName: "Arcadia",
-                configuration: "2 BHK & 3 BHK",
+                configuration: "2 BHK & 3 BHK & 4 BHK",
             },
         ],
         floorsData: [
@@ -10867,7 +10897,7 @@ export const data = [
         description: [
             {
                 towerName: "Marigold",
-                configuration: "2 BHK & 3 BHK",
+                configuration: "2 BHK & 3 BHK & 4 BHK",
             },
         ],
         floorsData: [
@@ -14649,13 +14679,7 @@ export const data = [
                                 size: "11'0'' x 14'6''",
                                 polygon: "1003,808,1059,389,603,381,484,802",
                             },
-                            {
-                                id: 3,
-                                name: "Master Bedroom passage",
-                                size: "2'11'' x 3'3''",
-                                polygon: "1154,704,1152,802,1030,808,1019,702"
-                            },
-                            {
+                                                        {
                                 id: 4,
                                 name: "Bedroom",
                                 size: "10'6'' x 12'6''",
@@ -14723,13 +14747,7 @@ export const data = [
                                 size: "11'0'' x 14'6''",
                                 polygon: "1141,429,696,427,696,1010,1136,1007",
                             },
-                            {
-                                id: 3,
-                                name: "Master Bedroom passage",
-                                size: "2'11'' x 3'3''",
-                                polygon: "1263,874,1263,1012,1144,1012,1141,872"
-                            },
-                            {
+                                                        {
                                 id: 4,
                                 name: "Bedroom",
                                 size: "10'6'' x 12'6''",
@@ -14808,13 +14826,7 @@ export const data = [
                                 size: "11'0'' x 14'6''",
                                 polygon: "1995,808,1936,384,2392,382,2511,806",
                             },
-                            {
-                                id: 1,
-                                name: "Master Bedroom passage",
-                                size: "2'11'' x 3'3''",
-                                polygon: "1849,803,1846,700,1973,694,1973,806"
-                            },
-                            {
+                                                        {
                                 id: 3,
                                 name: "Bedroom",
                                 size: "10'6'' x 12'6''",
@@ -14882,13 +14894,7 @@ export const data = [
                                 size: "11'0'' x 14'6''",
                                 polygon: "1857,1012,1857,424,2302,421,2305,1007",
                             },
-                            {
-                                id: 1,
-                                name: "Master Bedroom passage",
-                                size: "2'11'' x 3'3''",
-                                polygon: "1735,875,1738,1007,1860,1010,1860,872"
-                            },
-                            {
+                                                        {
                                 id: 3,
                                 name: "Bedroom",
                                 size: "10'6'' x 12'6''",
@@ -15896,7 +15902,7 @@ export const data = [
         description: [
             {
                 towerName: "Arcadia",
-                configuration: "2 BHK & 3 BHK",
+                configuration: "3 BHK",
             },
         ],
         floorsData: [
@@ -16131,7 +16137,7 @@ export const data = [
                 buttonSettings: {
                     threeBHK: {
                         bgColor: "#eca9f7",
-                        text: "3BHK PRESIDENTIA",
+                        text: "3BHK",
                     },
                 },
                 units: [

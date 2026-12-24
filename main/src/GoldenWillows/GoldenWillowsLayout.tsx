@@ -4,17 +4,22 @@ import WithoutbgHeader from '../components/WithoutbgHeader';
 import Tooltip from '@mui/material/Tooltip';
 import { data } from '../data/GoldenMasterPlanData';
 import { useNavigate } from 'react-router-dom';
-import { MEDIA_BASE, isOfflineBuild } from '../offlineConfig';
+import { MEDIA_BASE, isOfflineBuild, media } from '../offlineConfig';
+
+// Zones that have a video on hiranandanigoldenwillows.com (opened by clicking the zone heading)
+const ZONE_VIDEOS = [1, 2, 3, 6, 7, 8, 9];
+const zoneOf = (heading: string) => { const m = /ZONE-?\s*(\d+)/i.exec(heading || ''); return m ? Number(m[1]) : null; };
 export default function GoldenWillowsLayout() {
     const [hoveredId, setHoveredId] = useState<Number | null>(null);
     const [selectedId, setSelectedId] = useState<Number | null>(null);
     const [showVideo, setShowVideo] = useState(false);
     const [showImage, setShowImage] = useState(false);
+    const [zoneVideo, setZoneVideo] = useState<number | null>(null);
 
 
-    const uniqueAmenities = [
-        ...new Map(data.map(item => [item.id, item])).values()
-    ];
+    // One row per amenity; keep the first entry of each id so its zone heading is not lost
+    // (e.g. id 29 appears twice and the second copy has no "ZONE-9" heading)
+    const uniqueAmenities = data.filter((item, i) => data.findIndex((d) => d.id === item.id) === i);
 
     const navigate = useNavigate();
 
@@ -53,13 +58,24 @@ export default function GoldenWillowsLayout() {
                     {uniqueAmenities.map((item) => (
                         <div key={item.id} className=" group">
                             {/* Category Heading */}
-                            {item.heading && (
-                                <div className="py-1 
+                            {item.heading && (() => {
+                                const zone = zoneOf(item.heading);
+                                const hasVideo = zone !== null && ZONE_VIDEOS.includes(zone);
+                                return (
+                                    <div
+                                        onClick={hasVideo ? () => setZoneVideo(zone) : undefined}
+                                        title={hasVideo ? "Play zone video" : undefined}
+                                        className={`py-1 
                                 text-[11px] uppercase tracking-widest 
-                                text-[#333333]/60 font-semibold px-4 mb-1">
-                                    {item.heading}
-                                </div>
-                            )}
+                                text-[#333333]/60 font-semibold px-4 mb-1 flex items-center gap-2
+                                ${hasVideo ? "cursor-pointer hover:text-[#c59d5f]" : ""}`}>
+                                        <span>{item.heading}</span>
+                                        {hasVideo && (
+                                            <span className="shrink-0 w-5 h-5 rounded-full bg-[#e6a524] text-white text-[9px] flex items-center justify-center">▶</span>
+                                        )}
+                                    </div>
+                                );
+                            })()}
 
                             {/* Amenity Card */}
                             <div
@@ -233,6 +249,23 @@ export default function GoldenWillowsLayout() {
                     />
                     )}
 
+                </div>
+            )}
+
+            {zoneVideo !== null && (
+                <div className='w-full h-full absolute top-0 left-0 bg-black/90 z-[4000] flex justify-center items-center p-5'>
+                    <button
+                        onClick={() => setZoneVideo(null)}
+                        className="absolute top-2  right-2 bg-black/80 text-white px-3 py-3 rounded-lg text-[16px] font-bold hover:bg-black/80 transition"
+                    >
+                        ✕
+                    </button>
+                    <video
+                        key={zoneVideo}
+                        src={media(`videos/Golden_Willows/Golden_Willows_Zone_${zoneVideo}.mp4`, `https://hiranandanigoldenwillows.com/assets/videos/Zone_${zoneVideo}_video.mp4`)}
+                        className="w-[85%] h-full"
+                        autoPlay playsInline controls
+                    />
                 </div>
             )}
 

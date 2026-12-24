@@ -4,6 +4,7 @@ import EntrancePageGoldenWillows from './GoldenWillows/EntrancePageGoldenWillows
 import ProjectHighlights_Gold from './GoldenWillows/ProjectHighlights_Gold.tsx'
 import NabarGoldenWillows from './components/NavbarGoldenWillows.tsx'
 import LocationPage_Gold from './GoldenWillows/LocationPage_Gold.tsx';
+import Location360_Gold from './GoldenWillows/Location360_Gold.tsx'
 import ProjectStatus_Golden from './GoldenWillows/ProjectStatus_Golden.tsx'
 import GalleryPageGolden from './GoldenWillows/GalleryPageGolden.tsx'
 import GoldenWillowsLayout from './GoldenWillows/GoldenWillowsLayout.tsx'
@@ -52,6 +53,7 @@ function App() {
         <Route path="/" element={<EntrancePageGoldenWillows />} />
         <Route path="/project_highlights" element={<ProjectHighlights_Gold />} />
         <Route path="/location" element={<LocationPage_Gold />} />
+        <Route path="/location_360" element={<Location360_Gold />} />
         <Route path="/project_status" element={<ProjectStatus_Golden />} />
         <Route path="/gallery" element={<GalleryPageGolden />} />
         <Route path="/goldenwillowslayout" element={<GoldenWillowsLayout />} />
@@ -67,6 +69,7 @@ function App() {
          <Route path="/orchid" element={<Orchid/>}/>
         <Route path="/mayflower" element={<MayFlower/>}/>
         <Route path="/walkthrough" element={<Walkthrough/>}/>
+        <Route path="/walkthrough/:tower" element={<Walkthrough />} />
 
         
 

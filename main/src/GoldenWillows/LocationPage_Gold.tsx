@@ -1,10 +1,12 @@
 import { projecthighexterior as bgImage } from '../cdn/images';
 import Header from '../components/Header';
 import { MEDIA_BASE, isOfflineBuild } from '../offlineConfig';
+import { useNavigate } from "react-router-dom";
 
 
 
 export default function LocationPage_Gold() {
+  const navigate = useNavigate();
   return (
     <div
       className="h-screen w-screen relative bg-cover bg-no-repeat overflow-hidden bg-center"
@@ -49,6 +51,15 @@ export default function LocationPage_Gold() {
           />
           )}
         </div>
+      </div>
+      {/* 360 view button, as on the live site's Location page */}
+      <div className="absolute bottom-[110px] right-6 z-30">
+        <button
+          onClick={() => navigate('/location_360')}
+          className="bg-black/50 hover:bg-black/70 text-white w-16 h-16 rounded-full text-[18px] font-bold flex items-center justify-center transition"
+        >
+          360°
+        </button>
       </div>
       {/* <Navbar /> */}
 

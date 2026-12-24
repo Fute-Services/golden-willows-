@@ -4,6 +4,7 @@ import { Tooltip, Button, Modal, Box, IconButton } from "@mui/material";
 import CloseIcon from "@mui/icons-material/Close";
 // import { data } from '../../../data/GoldenWillowsData';
 import { data } from '../../data/GoldenWillowsData';
+import { towerInfo } from '../../data/towerInfo';
 
 
 
@@ -29,13 +30,17 @@ export default function FloorPage() {
     const isRefugeFloor = refugeFloors.includes(floorNumber);
 
     const location = useLocation();
-    const towerId = location.state?.towerId || 1;
+    // Tower from the URL (/acacia_floor/10), so a reload or a shared link still shows the right tower
+    const towerFromPath = data.find((t) => location.pathname.toLowerCase().includes(`/${t.name.toLowerCase()}_`));
+    const towerId = towerFromPath?.id || location.state?.towerId || 1;
     const tower = data.find((t) => t.id === towerId) || data[0];
     const towerName = tower.name.toLowerCase();
     const destinationTower = towerName;
     const isMarigold = towerName === "marigold";
     const isZenia = tower?.name === "ZENIA" || tower?.id === 8;
-    const isRefugeFloorForUnits = (isZenia || towerName === "acacia") ? isRefugeFloor : false;
+    // Towers with a separate refuge-floor unit layout (Marigold: 4BHK + 2BHK on refuge floors)
+    const isRefugeFloorForUnits = (isZenia || towerName === "acacia" || isMarigold) ? isRefugeFloor : false;
+    const panel = towerInfo(towerName, floorNumber);
     const shouldFilterJodi3 = isRefugeFloor && (towerName === "acacia" || isZenia);
 
     const isRefugeArea = (unitId: number) => {
@@ -203,7 +208,7 @@ export default function FloorPage() {
                             )}
                         </>
                     ) : (
-                        singleFloor.units.filter((unit: any) => !(isRefugeFloorForUnits && unit.id % 100 === 6)).map((unit: any) => (
+                        singleFloor.units.filter((unit: any) => !isRefugeArea(unit.id)).map((unit: any) => (
                             <ul key={unit.id}>
                                 <li
                                     className={`
@@ -403,7 +408,7 @@ export default function FloorPage() {
                             )}
                         </>
                     ) : (
-                        singleFloor.units.filter((unit: any) => !(isRefugeFloorForUnits && unit.id % 100 === 6)).map((unit: any) => (
+                        singleFloor.units.filter((unit: any) => !isRefugeArea(unit.id)).map((unit: any) => (
                             <Tooltip
                                 key={unit.id}
                                 title={isRefugeArea(unit.id) ? "" : `${unit.name} (${unit.type})`}
@@ -475,6 +480,27 @@ export default function FloorPage() {
                         Zoom Image
                     </Button>
 
+                    {/* Marigold has its own floor walkthrough on the live site */}
+                    {isMarigold && (
+                        <Button
+                            fullWidth
+                            onClick={() => navigate("/walkthrough/marigold")}
+                            sx={{
+                                mb: 1,
+                                color: "white",
+                                backgroundColor: "#fdaf17",
+                                borderRadius: "4px",
+                                textTransform: "none",
+                                fontSize: "15px",
+                                fontWeight: "semibold",
+                                py: 1,
+                                "&:hover": { backgroundColor: "#5d5c61" },
+                            }}
+                        >
+                            Walkthrough
+                        </Button>
+                    )}
+
                     {tower?.jodi && tower.jodi.length > 0 && (
                         <Button
                             fullWidth
@@ -504,13 +530,13 @@ export default function FloorPage() {
                             Tower Name: <span className="font-normal text-gray-600">{tower.name.charAt(0) + tower.name.slice(1).toLowerCase()}</span>
                         </div>
                         <div className="text-[13px] text-gray-700 font-semibold">
-                            Configuration Available: <span className="font-normal text-gray-600">{tower.description[0]?.configuration || "2 BHK"}</span>
+                            Configuration Available: <span className="font-normal text-gray-600">{panel?.config || tower.description[0]?.configuration || "2 BHK"}</span>
                         </div>
                         <div className="text-[13px] text-gray-700 font-semibold">
-                            {(tower.id === 1) ? "8" : "4"} Apartments Per Floor
+                            {panel?.apartments ?? ((tower.id === 1) ? "8" : "4")} Apartments Per Floor
                         </div>
                         <div className="text-[13px] text-gray-700 font-semibold">
-                            Unique Views Of the <span className="font-normal text-gray-600">{(tower.id === 1 || tower.id === 2) ? "Garden and Temple" : "Garden and City"}</span>
+                            Unique Views Of the <span className="font-normal text-gray-600">{panel?.views || ((tower.id === 1 || tower.id === 2) ? "Garden and Temple" : "Garden and City")}</span>
                         </div>
                     </Box>
                 </div>

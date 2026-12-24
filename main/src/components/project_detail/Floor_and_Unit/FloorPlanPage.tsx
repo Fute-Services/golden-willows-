@@ -8,6 +8,7 @@ import CloseIcon from "@mui/icons-material/Close";
 import { floors } from './orchid';
 
 import WithoutbgHeader from '../../WithoutbgHeader';
+import { towerInfo } from '../../../data/towerInfo';
 
 export default function Floor_Stadia() {
     const { id } = useParams<{ id: string }>();
@@ -26,6 +27,8 @@ export default function Floor_Stadia() {
     // const [isJodiOpen, setImageJodiOpen] = useState(false);
 
     const location = useLocation();
+    // Floor ids are one less than the floor number shown (id 9 = 10th floor)
+    const panel = singleFloor ? towerInfo("orchid", singleFloor.id + 1) : null;
 
     const [isJodiOpen, setImageJodiOpen] = useState(false);
 
@@ -305,6 +308,21 @@ export default function Floor_Stadia() {
                         </Button>
                     </div>
 
+                    {/* Tower facts, as on hiranandanigoldenwillows.com */}
+                    {panel && (
+                        <div className="mt-3 p-3 border-t border-gray-300 w-full flex flex-col gap-3 text-left">
+                            <div className="text-[13px] text-gray-700 font-semibold">
+                                Tower Name: <span className="font-normal text-gray-600">Orchid</span>
+                            </div>
+                            <div className="text-[13px] text-gray-700 font-semibold">
+                                Configuration Available: <span className="font-normal text-gray-600">{panel.config}</span>
+                            </div>
+                            <div className="text-[13px] text-gray-700 font-semibold">{panel.apartments} Apartments Per Floor</div>
+                            <div className="text-[13px] text-gray-700 font-semibold">
+                                Unique Views Of the <span className="font-normal text-gray-600">{panel.views}</span>
+                            </div>
+                        </div>
+                    )}
                     {/* <div className="mt-3 p-2 border border-gray-300 rounded-sm w-full">
                     <h3 className="text-lg font-semibold mb-4">TOWER FEATURES</h3>
                     <ul className="list-disc list-inside space-y-2 text-[12px]">

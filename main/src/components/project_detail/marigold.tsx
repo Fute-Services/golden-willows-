@@ -192,7 +192,7 @@ export default function Marigold() {
                 <p className="text-sm text-gray-200 leading-relaxed">
                     Configuration Available:<br />
                     <span className="text-lg font-semibold text-white mt-1 inline-block bg-amber-500/25 px-5 py-1.5 rounded-full border border-amber-500/40 shadow-inner">
-                        2 BHK & 3 BHK
+                        2 BHK & 3 BHK & 4 BHK
                     </span>
                 </p>
             </div>

@@ -17,7 +17,9 @@ export default function UnitPage() {
         return rgbaStr;
     };
     const location = useLocation();
-    const towerId = location.state?.towerId || 1;
+    // Tower from the URL (/acacia_unit/101), so a reload or a shared link still shows the right tower
+    const towerFromPath = data.find((t: any) => location.pathname.toLowerCase().includes(`/${t.name.toLowerCase()}_`));
+    const towerId = towerFromPath?.id || location.state?.towerId || 1;
     const tower = data.find((t) => t.id === towerId) || data[0];
     const floors = tower.floors;
 

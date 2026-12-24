@@ -183,7 +183,7 @@ import {
 export const description = [
     {
         towerName: "Orchid",
-        configuration: "2 BHK & 4 BHK",
+        configuration: "2 BHK",
     },
 ];
 
@@ -326,13 +326,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -370,7 +364,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -406,13 +400,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -450,7 +438,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -553,8 +541,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -633,8 +621,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -3048,13 +3036,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -3092,7 +3074,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -3128,13 +3110,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -3172,7 +3148,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -3275,8 +3251,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -3355,8 +3331,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -5770,13 +5746,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -5814,7 +5784,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -5850,13 +5820,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -5894,7 +5858,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -5997,8 +5961,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -6077,8 +6041,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -8491,13 +8455,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -8535,7 +8493,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -8571,13 +8529,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -8615,7 +8567,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -8718,8 +8670,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -8798,8 +8750,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -11214,13 +11166,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -11258,7 +11204,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -11294,13 +11240,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -11338,7 +11278,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -11441,8 +11381,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -11521,8 +11461,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -13935,13 +13875,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -13979,7 +13913,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -14015,13 +13949,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -14059,7 +13987,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -14162,8 +14090,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -14242,8 +14170,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -16656,13 +16584,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -16700,7 +16622,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -16736,13 +16658,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -16780,7 +16696,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -16883,8 +16799,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -16963,8 +16879,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -19377,13 +19293,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -19421,7 +19331,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -19457,13 +19367,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -19501,7 +19405,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -19604,8 +19508,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -19684,8 +19588,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -22099,13 +22003,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -22143,7 +22041,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -22179,13 +22077,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -22223,7 +22115,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -22326,8 +22218,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -22406,8 +22298,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -24821,13 +24713,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -24865,7 +24751,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -24901,13 +24787,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -24945,7 +24825,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -25048,8 +24928,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -25128,8 +25008,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -27543,13 +27423,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -27587,7 +27461,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -27623,13 +27497,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -27667,7 +27535,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -27770,8 +27638,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -27850,8 +27718,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -30265,13 +30133,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -30309,7 +30171,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -30345,13 +30207,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -30389,7 +30245,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -30492,8 +30348,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -30572,8 +30428,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -32986,13 +32842,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -33030,7 +32880,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -33066,13 +32916,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -33110,7 +32954,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -33213,8 +33057,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -33293,8 +33137,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -35707,13 +35551,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -35751,7 +35589,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -35787,13 +35625,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -35831,7 +35663,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -35934,8 +35766,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -36014,8 +35846,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -38428,13 +38260,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -38472,7 +38298,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -38508,13 +38334,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -38552,7 +38372,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -38655,8 +38475,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -38735,8 +38555,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -41149,13 +40969,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -41193,7 +41007,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -41229,13 +41043,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -41273,7 +41081,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -41376,8 +41184,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -41456,8 +41264,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -43870,13 +43678,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -43914,7 +43716,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -43950,13 +43752,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -43994,7 +43790,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -44097,8 +43893,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -44177,8 +43973,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -46591,13 +46387,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -46635,7 +46425,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -46671,13 +46461,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -46715,7 +46499,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -46818,8 +46602,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -46898,8 +46682,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -49312,13 +49096,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -49356,7 +49134,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -49392,13 +49170,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -49436,7 +49208,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -49539,8 +49311,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -49619,8 +49391,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -52033,13 +51805,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -52077,7 +51843,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -52113,13 +51879,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -52157,7 +51917,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -52260,8 +52020,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -52340,8 +52100,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -54755,13 +54515,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -54799,7 +54553,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -54835,13 +54589,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -54879,7 +54627,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -54982,8 +54730,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -55062,8 +54810,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -57476,13 +57224,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -57520,7 +57262,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -57556,13 +57298,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -57600,7 +57336,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -57703,8 +57439,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -57783,8 +57519,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -60200,13 +59936,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -60244,7 +59974,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -60280,13 +60010,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -60324,7 +60048,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -60427,8 +60151,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -60507,8 +60231,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -62921,13 +62645,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -62965,7 +62683,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -63001,13 +62719,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -63045,7 +62757,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -63148,8 +62860,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -63228,8 +62940,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -65643,13 +65355,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -65687,7 +65393,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -65723,13 +65429,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -65767,7 +65467,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -65870,8 +65570,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -65950,8 +65650,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -68364,13 +68064,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -68408,7 +68102,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -68444,13 +68138,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -68488,7 +68176,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -68591,8 +68279,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -68671,8 +68359,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -71085,13 +70773,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -71129,7 +70811,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -71165,13 +70847,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -71209,7 +70885,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -71312,8 +70988,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -71392,8 +71068,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -73806,13 +73482,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -73850,7 +73520,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -73886,13 +73556,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -73930,7 +73594,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -74033,8 +73697,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -74113,8 +73777,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -76527,13 +76191,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -76571,7 +76229,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -76607,13 +76265,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -76651,7 +76303,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -76754,8 +76406,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -76834,8 +76486,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -79249,13 +78901,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -79293,7 +78939,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -79329,13 +78975,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -79373,7 +79013,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -79476,8 +79116,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -79556,8 +79196,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -81939,8 +81579,8 @@ export const floors = [
             imageHeight: "499",
         },
         buttonSettings: {
-            fourBHK: { bgColor: "#eca9f7 ", text: "3BHK PREMIA" },
-            threeBHK: { bgColor: "#00ffe5", text: "3BHK GRANDE" },
+            fourBHK: { bgColor: "#eca9f7 ", text: "2BHK LUXE" },
+            threeBHK: { bgColor: "#00ffe5", text: "2BHK GRANDE" },
         },
         units: [
             {
@@ -81989,13 +81629,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -82033,7 +81667,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -82069,13 +81703,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -82113,7 +81741,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -82216,8 +81844,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -82296,8 +81924,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -84354,8 +83982,8 @@ export const floors = [
             imageHeight: "499",
         },
         buttonSettings: {
-            fourBHK: { bgColor: "#eca9f7 ", text: "3BHK PREMIA" },
-            threeBHK: { bgColor: "#00ffe5", text: "3BHK GRANDE" },
+            fourBHK: { bgColor: "#eca9f7 ", text: "2BHK LUXE" },
+            threeBHK: { bgColor: "#00ffe5", text: "2BHK GRANDE" },
         },
         units: [
             {
@@ -84404,13 +84032,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -84448,7 +84070,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -84484,13 +84106,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -84528,7 +84144,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -84631,8 +84247,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -84711,8 +84327,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -86766,8 +86382,8 @@ export const floors = [
             imageHeight: "499",
         },
         buttonSettings: {
-            fourBHK: { bgColor: "#eca9f7 ", text: "3BHK PREMIA" },
-            threeBHK: { bgColor: "#00ffe5", text: "3BHK GRANDE" },
+            fourBHK: { bgColor: "#eca9f7 ", text: "2BHK LUXE" },
+            threeBHK: { bgColor: "#00ffe5", text: "2BHK GRANDE" },
         },
         units: [
             {
@@ -86816,13 +86432,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -86860,7 +86470,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -86896,13 +86506,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -86940,7 +86544,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -87043,8 +86647,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -87123,8 +86727,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -89178,8 +88782,8 @@ export const floors = [
             imageHeight: "499",
         },
         buttonSettings: {
-            fourBHK: { bgColor: "#eca9f7 ", text: "3BHK PREMIA" },
-            threeBHK: { bgColor: "#00ffe5", text: "3BHK GRANDE" },
+            fourBHK: { bgColor: "#eca9f7 ", text: "2BHK LUXE" },
+            threeBHK: { bgColor: "#00ffe5", text: "2BHK GRANDE" },
         },
         units: [
             {
@@ -89228,13 +88832,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -89272,7 +88870,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -89308,13 +88906,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -89352,7 +88944,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -89455,8 +89047,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -89535,8 +89127,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -91590,8 +91182,8 @@ export const floors = [
             imageHeight: "499",
         },
         buttonSettings: {
-            fourBHK: { bgColor: "#eca9f7 ", text: "3BHK PREMIA" },
-            threeBHK: { bgColor: "#00ffe5", text: "3BHK GRANDE" },
+            fourBHK: { bgColor: "#eca9f7 ", text: "2BHK LUXE" },
+            threeBHK: { bgColor: "#00ffe5", text: "2BHK GRANDE" },
         },
         units: [
             {
@@ -91640,13 +91232,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -91684,7 +91270,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -91720,13 +91306,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -91764,7 +91344,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -91867,8 +91447,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -91947,8 +91527,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -94002,8 +93582,8 @@ export const floors = [
             imageHeight: "499",
         },
         buttonSettings: {
-            fourBHK: { bgColor: "#eca9f7 ", text: "3BHK PREMIA" },
-            threeBHK: { bgColor: "#00ffe5", text: "3BHK GRANDE" },
+            fourBHK: { bgColor: "#eca9f7 ", text: "2BHK LUXE" },
+            threeBHK: { bgColor: "#00ffe5", text: "2BHK GRANDE" },
         },
         units: [
             {
@@ -94052,13 +93632,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -94096,7 +93670,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -94132,13 +93706,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -94176,7 +93744,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -94279,8 +93847,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -94359,8 +93927,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {
@@ -96414,8 +95982,8 @@ export const floors = [
             imageHeight: "499",
         },
         buttonSettings: {
-            fourBHK: { bgColor: "#eca9f7 ", text: "3BHK PREMIA" },
-            threeBHK: { bgColor: "#00ffe5", text: "3BHK GRANDE" },
+            fourBHK: { bgColor: "#eca9f7 ", text: "2BHK LUXE" },
+            threeBHK: { bgColor: "#00ffe5", text: "2BHK GRANDE" },
         },
         units: [
             {
@@ -96464,13 +96032,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "1330,733,1327,841,1719,841,1714,730",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -96508,7 +96070,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "1250,733,1333,736,1327,839,1245,839",
                     },
@@ -96544,13 +96106,7 @@ export const floors = [
                         size: "5'6\" x 3'3\"",
                         polygon: "399,259,494,259,494,298,399,298",
                     },
-                    {
-                        id: 6,
-                        name: "Master Bedroom Passage",
-                        size: "4'0\" x 3'3\"",
-                        polygon: "985,819,1165,814,1181,949,964,957",
-                    },
-                    {
+                                        {
                         id: 7,
                         name: "Master Toilet",
                         size: "7'6\" x 4'6\"",
@@ -96588,7 +96144,7 @@ export const floors = [
                     },
                     {
                         id: 15,
-                        name: "Walk-in",
+                        name: "Master Bedroom Passage",
                         size: "1'8\" x 3'3\"",
                         polygon: "380,259,400,259,400,298,380,298",
                     },
@@ -96691,8 +96247,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "539,80,615,80,622,112,543,112",
                     },
                     // {
@@ -96771,8 +96327,8 @@ export const floors = [
                     },
                     {
                         id: 12,
-                        name: "Master Balcony",
-                        size: "6.0\" x 4'0\"",
+                        name: "Balcony",
+                        size: "6'0\" x 4'0\"",
                         polygon: "1722,269,1976,269,1979,356,1963,356,1963,443,1725,443,1725,356",
                     },
                     // {

@@ -22,7 +22,9 @@ export default function JodiUnit() {
     const floorNumber = numericId ? Math.floor(numericId / 100) : 2;
     const isRefugeFloor = [6, 11, 16, 21, 26, 31, 36].includes(floorNumber);
 
-    const towerId = location.state?.towerId || 1;
+    // Tower from the URL (/acacia_unit/101), so a reload or a shared link still shows the right tower
+    const towerFromPath = data.find((t: any) => location.pathname.toLowerCase().includes(`/${t.name.toLowerCase()}_`));
+    const towerId = towerFromPath?.id || location.state?.towerId || 1;
     const tower = data.find((t: any) => t.id === towerId) || data[0];
     const isZenia = tower.name === "ZENIA" || tower.id === 8;
     const refugeFloor = (isZenia && isRefugeFloor) ? tower.floors?.find((f: any) => f.title === `FLOOR-${floorNumber}`) || tower.floors?.[1] : null;
